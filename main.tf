@@ -21,3 +21,4 @@ output "example2_bucket_suffix" {
 output "pr_to_main_bucket_suffix" {
   value = random_id.pr_to_main_bucket_suffix.hex
 }
+
