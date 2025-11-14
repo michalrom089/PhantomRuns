@@ -1,7 +1,15 @@
-resource "aws_s3_bucket" "Example" {
-    bucket = "my-unique-bucket-name-1234512341432"
+resource "random_id" "example_bucket_suffix" {
+  byte_length = 8
 }
 
-resource "aws_s3_bucket" "Example2" {
-    bucket = "my-unique-bucket-name-78954353980"
+resource "random_id" "example2_bucket_suffix" {
+  byte_length = 8
+}
+
+output "example_bucket_suffix" {
+  value = random_id.example_bucket_suffix.hex
+}
+
+output "example2_bucket_suffix" {
+  value = random_id.example2_bucket_suffix.hex
 }
